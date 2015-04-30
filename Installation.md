@@ -16,17 +16,19 @@ If you have [git](http://git-scm.com/) you can obtain the source code by:
 
 Or you can download a source code from the [repository page](https://github.com/wasit7/parallel_forest)
 
-If you intend to run this project on local computer, please make sure that engines' working directory is the project folder.
+# Run
+## Linux
+If you intend to run this project on local computer, please make sure that engines' working directory is the project directory.
 
 In order to have project's directory as working directory of the engines, add this line to code in `scmaster.py` before any remote import on engines.
 
 `self.dview.execute('os.chdir("path_to_your_project_directory")')`
 
-# Run
-## Linux
-For local computer, start the ipcluster by execute:
+then start ipcluster by execute this command:
 
 `ipcluster2 start --n=number_of_engines_you_want`
+
+OR just run the command above in the project directory.
 
 Obtain the sample dataset by execuete:
 
